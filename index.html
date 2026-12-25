@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Spotify Player</title>
+    <link rel = "stylesheet" href = "style.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "./node_modules/three/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+<body>
+    <canvas id="three-background"></canvas>
+
+    <div id="overlay">
+        <div class="corner bottom-left">
+            <span id="title"></span>
+        </div>
+        <div class="corner bottom-right">
+            <span id="progress-time">0:00</span> / <span id="total-time">0:00</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script type="module" src="./scene/scene.js"></script>
+   
+</body>
+</html>

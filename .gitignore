@@ -1,0 +1,13 @@
+# Installed packages (npm install restores them)
+node_modules/
+
+# Build output
+dist/
+
+# Local secrets and logs
+.env
+*.log
+
+# System files
+Thumbs.db
+.DS_Store
